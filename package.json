@@ -1,0 +1,38 @@
+{
+  "name": "ballagh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Strapi application",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "strapi": "strapi",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+  },
+  "dependencies": {
+    "@strapi-community/cloudinary-media-library": "^1.0.3",
+    "@strapi/plugin-cloud": "5.25.0",
+    "@strapi/plugin-documentation": "^5.25.0",
+    "@strapi/plugin-users-permissions": "5.25.0",
+    "@strapi/provider-upload-cloudinary": "^5.25.0",
+    "@strapi/strapi": "5.25.0",
+    "better-sqlite3": "11.3.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "41f00443-194c-4776-a59b-6e74a89d15da",
+    "installId": "f7fc835bed728e0676fa6dfe5b3639c5e72591b1bb958ab81dd790d6e5610415"
+  }
+}
